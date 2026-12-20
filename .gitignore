@@ -1,0 +1,7 @@
+build/
+circuit_analyzer
+test_project
+*.o
+*.tmp
+data/circuit_history.txt
+data/latest_report.txt

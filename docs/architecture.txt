@@ -1,0 +1,14 @@
+USER
+  |
+  v
+MAIN MENU (main.c)
+  |------------------|-------------------|
+  v                  v                   v
+SOLVER            DECODER            HISTORY VIEW
+(solver.c)        (decoder.c)        (file_handler.c)
+  |
+  +------ successful Circuit result ------+
+                 |                         |
+                 v                         v
+        FILE HANDLER                  REPORT MODULE
+       (history file)                (latest report)
