@@ -4,7 +4,7 @@
 Simple Circuit Analyzer and Component Decoder
 
 ## Student information
-Name: [Fill in] | Roll number: [Fill in] | Division/batch: [Fill in] | GitHub: [Fill in]
+Name: [Sonam kumbhar] | Roll number:[21] | Division/batch: [A] | GitHub: [https://github.com/SonamKumbhar-hub/circuit-analyzer]
 
 ## Engineering scenario
 In an electronics teaching laboratory, students calculate simple resistor circuits and identify passive component values. Repeating calculations manually can lead to mistakes, and students may want to review earlier calculations.

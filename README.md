@@ -108,9 +108,9 @@ Only ideal DC series and parallel resistor circuits are supported. The history f
 Mixed series-parallel circuits, search/filter history and a graphical circuit view.
 
 ## 15. Student information
-Name: sonam kumbhar
+Name: Sonam Kumbhar
 Roll number: 21
 Division/batch: A
-GitHub repository: [Fill in]
+GitHub repository: [https://github.com/SonamKumbhar-hub/circuit-analyzer]
 
 
